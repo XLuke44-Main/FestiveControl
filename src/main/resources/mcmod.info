@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "festivecontrol",
+    "name": "Festive Control",
+    "description": "Toggle Halloween, Christmas, and New Year features.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/XLuke44-Main/FestiveControl",
+    "updateUrl": "",
+    "authorList": ["XLuke44"],
+    "credits": "",
+    "logoFile": "assets/festivecontrol/logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

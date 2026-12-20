@@ -1,0 +1,11 @@
+Debug:
+
+./gradlew clean build --refresh-dependencies --warning-mode all --info --no-daemon
+
+Normal:
+
+./gradlew clean build --warning-mode none --no-daemon
+
+Clean:
+
+./gradlew clean --no-daemon
